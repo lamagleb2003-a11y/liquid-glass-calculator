@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Unpack project
-        run: unzip -q GlassCalculator-LiquidGlass-AndroidStudio.zip -d project
+        run: unzip -q LiquidGlassCalculator-FULL-AndroidStudio.zip -d project
 
       - uses: actions/setup-java@v4
         with:
